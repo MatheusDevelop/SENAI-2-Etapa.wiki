@@ -1,6 +1,11 @@
 <h2>EXERCICIOS SQL</h2>
+<h3>DER</h3>
+1 - 
+Uma empresa possui vários veículos
+Um veículo possui marca(gm, ford, fiat), modelo(onix, fiesta, argo) e placa
+Um Cliente (cpf, nome) aluga um ou mais veículos
 <p>
-
+<h3>Aplicando conceitos fisicos em SQL</h3>
 1 - Uma clínica veterinária deseja cadastrar os pets que são atendidos na clínica. 
 A clínica contém um endereço;
 Os pets deverão ter nome, data de nascimento, tipo de pet;

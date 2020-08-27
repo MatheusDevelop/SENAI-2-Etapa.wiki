@@ -27,3 +27,6 @@ Para ajudar na construção da modelagem, Paulo Brandão e Diego de Souza dispon
 - Uma turma deve fazer parte de um único curso;
 - O objetivo deve conter data e hora como obrigatórios, e nota inicialmente como um dado vazio para ser preenchido pelo docente na entrega da meta;
 - O objetivo deve pertencer à uma categoria: Crítico, Desejável ou Oculto;
+
+<strong>Repositório do projeto feito </strong>
+https://github.com/ViniciusMirandaDev/ProjetoEdux-Sprint1-DevXS-2-Termo

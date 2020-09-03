@@ -1,7 +1,7 @@
 # Exercicios
 Exercicio Clinica Veterinaria:
  
--[ ]  Criar um novo projeto de API
+- [ ]  Criar um novo projeto de API
 - [ ]  Estruturar ambiente para trabalhar com DDD
     - [ ]  Repositories
     - [ ]  Context
